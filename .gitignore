@@ -1,0 +1,23 @@
+# Data are downloaded by the pipeline - never commit them
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# Large model objects
+outputs/model_objects/*
+!outputs/model_objects/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

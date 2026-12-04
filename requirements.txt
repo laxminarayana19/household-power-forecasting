@@ -1,0 +1,21 @@
+# Core analysis
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.9
+scikit-learn>=1.4
+statsmodels>=0.14.1
+joblib>=1.3
+xgboost>=2.0
+
+# Foundation model (Chronos-Bolt). CPU-only torch is enough.
+torch>=2.2
+chronos-forecasting>=1.4
+
+# Notebooks and tests
+jupyter
+nbformat
+pytest
+
+# Optional: TimeGPT alternative (needs an API key)
+# nixtla
